@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<head>
+
+<title>Online Voting System</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+}
+
+.container {
+    width: 520px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+h2, h3 {
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+textarea { resize: none; }
+
+.error {
+    color: rgb(204, 0, 0);
+    font-size: 13px;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #27ae60;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #914321;
+}
+
+#result {
+    display: none;
+    margin-top: 20px;
+    background: #20cbcb;
+    padding: 15px;
+    border-radius: 6px;
+}
+</style>
+</head>
+<script src="exp1.js"></script>
+<body>
+
+<div class="container">
+
+<h2>Voter Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+<label>Full Name</label>
+<input type="text" id="name">
+<div class="error" id="nameError"></div>
+
+<label>Parent Name</label>
+<input type="text" id="parent">
+<div class="error" id="parentError"></div>
+
+<label>Date of Birth</label>
+<input type="date" id="dob" onchange="calculateAge()">
+<div class="error" id="dobError"></div>
+
+<label>Age</label>
+<input type="number" id="age" readonly>
+<div class="error" id="ageError"></div>
+
+<label>Gender</label>
+<select id="gender">
+<option value="">Select</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+<label>Aadhaar Number</label>
+<input type="text" id="aadhaar" placeholder="12-digit Aadhaar">
+<div class="error" id="aadhaarError"></div>
+
+<label>State</label>
+<input type="text" id="state">
+<div class="error" id="stateError"></div>
+
+<label>District</label>
+<input type="text" id="district">
+<div class="error" id="districtError"></div>
+
+<label>Pincode</label>
+<input type="text" id="pincode">
+<div class="error" id="pincodeError"></div>
+<div class="error" id="genderError"></div>
+
+<label>Email</label>
+<input type="text" id="email">
+<div class="error" id="emailError"></div>
+
+<label>Voter ID</label>
+<input type="text" id="voterId" placeholder="ABC1234567">
+<div class="error" id="voterError"></div>
+
+<label>Mobile</label>
+<input type="text" id="mobile">
+<div class="error" id="mobileError"></div>
+
+<label>Address</label>
+<textarea id="address" rows="3"></textarea>
+<div class="error" id="addressError"></div>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<!-- RESULT SECTION -->
+<div id="result">
+<h3>Registered Voter Details</h3>
+<p><b>Name:</b> <span id="rName"></span></p>
+<p><b>Parent:</b> <span id="rParent"></span></p>
+<p><b>DOB:</b> <span id="rDob"></span></p>
+<p><b>Age:</b> <span id="rAge"></span></p>
+<p><b>Gender:</b> <span id="rGender"></span></p>
+<p><b>Email:</b> <span id="rEmail"></span></p>
+<p><b>Voter ID:</b> <span id="rVoter"></span></p>
+<p><b>Mobile:</b> <span id="rMobile"></span></p>
+<p><b>Address:</b> <span id="rAddress"></span></p>
+<p><b>Aadhaar:</b> <span id="rAadhaar"></span></p>
+<p><b>State:</b> <span id="rState"></span></p>
+<p><b>District:</b> <span id="rDistrict"></span></p>
+<p><b>Pincode:</b> <span id="rPincode"></span></p>
+</div>
+
+</div>
+
+
+
+</body>
+
+
+</html>
+
+

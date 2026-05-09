@@ -1,0 +1,27 @@
+/* src/App.css */
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex-grow: 1; /* Ithu thaan footer-a keela thalli vaikkum */
+}
+
+/* Footer Styles (Unga App.jsx-la innum old footer iruntha athukkana style ithu) */
+.footer {
+  background-color: #1a1a1a;
+  border-top: 1px solid #333;
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.footer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,97 @@
+/* src/App.css */
+.dashboard-container {
+  width: 600px;         /* Made it much wider! */
+  min-height: 450px;
+  padding: 50px;        /* More breathing room inside */
+  border-radius: 24px;
+  text-align: center;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.time-text {
+  font-size: 5rem;      /* Huge clock */
+  margin: 20px 0;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.city-text {
+  font-size: 2rem;      /* Bigger city name */
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.temp-text {
+  font-size: 4.5rem;    /* Huge temperature */
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.desc-text {
+  font-size: 1.5rem;
+  text-transform: capitalize;
+  margin-bottom: 20px;
+}
+
+.button-group {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05); /* Cool hover effect */
+}
+
+.btn-theme {
+  background-color: #007BFF;
+  color: white;
+}
+
+.btn-unit {
+  background-color: #28A745;
+  color: white;
+}
+/* Add this to the bottom of src/App.css */
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.search-input {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.1rem;
+  width: 60%;
+  outline: none;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Dark mode compatibility for the input */
+.dashboard-container[style*="1e1e1e"] .search-input {
+  background-color: #333;
+  color: white;
+}
+
+.btn-search {
+  background-color: #6c757d;
+  color: white;
+}
